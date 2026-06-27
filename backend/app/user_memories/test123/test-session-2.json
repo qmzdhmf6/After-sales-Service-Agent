@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "你是一个有记忆的智能体助手，请基于上下文历史会话用户问题 (会话ID test-session-2)"
+  },
+  {
+    "role": "user",
+    "content": "怎么去颐和园"
+  },
+  {
+    "role": "assistant",
+    "content": "目的地：颐和园\n导航链接：[点击开始导航](https://api.map.baidu.com/direction?origin=name:起点|latlng:39.9042,116.4074&destination=name:颐和园|latlng:40.00456679358372,116.28059249358556&mode=driving&output=html&coord_type=bd09ll&src=webapp.baidu.openAPIdemo&region=北京市)"
+  }
+]
